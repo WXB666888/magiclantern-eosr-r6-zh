@@ -15,11 +15,19 @@
 
 ## 中文化内容
 
-- 移植 CJK 点阵字库加载与 UTF-8 渲染（`src/cjk_font.c`、`src/rbf_font.c`）
+- 移植 CJK 点阵字库加载与 UTF-8 渲染（`src/src/cjk_font.c`、`src/src/rbf_font.c`）
 - 菜单项、子菜单、选项、帮助与警告文本汉化
 - 显示层本地化：`ON` / `OFF` → `开` / `关`，`Canon` / `CANON` → `佳能`
 - 底层内部字符串、配置键（`MENUS.CFG`、`magic.cfg`）、Lua `menu.set()`、DNG 元数据**保持英文**以维持兼容
 - 帮助索引 `ML/doc/menuidx.dat` 仍按英文键索引，通过中文→英文反向映射保证按帮助键不出现 404
+
+## 界面预览
+
+![Magic Lantern EOS R6 中文版界面总览](docs/screenshots/00_cover.png)
+
+单页高清图：[视频](docs/screenshots/01_video.png) · [叠加](docs/screenshots/02_overlay.png) · [模块](docs/screenshots/03_modules.png) · [对焦](docs/screenshots/04_focus.png) · [调试](docs/screenshots/05_debug.png) · [最近使用](docs/screenshots/06_recent.png)
+
+> 效果图根据 R6 实机菜单内容重绘，用于展示中文界面布局与字库效果。
 
 ## 安装
 
