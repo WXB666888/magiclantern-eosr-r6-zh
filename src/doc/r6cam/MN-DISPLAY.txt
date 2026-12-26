@@ -1,0 +1,30 @@
+Display
+~~~~~~~
+
+Anamorphic
+``````````
+
+Your anamorphic lens desqueezed, **1.25x to 2x**, on the screen and in the viewfinder, also while recording. With open gate 4:3 too. It applies when the menu closes. **Playback** desqueezes your photos and movies too. The files don't change.
+
+Info screen with HDMI
+`````````````````````
+
+With an HDMI monitor or recorder, the camera screen becomes a large, clear info screen: REC and its time, card, shutter, aperture, ISO, WB, movie size, battery, temperature, open gate and anamorphic mode, heat budget. A red frame while recording. HDMI gets the clean image. Set Canon's **HDMI display** to camera + monitor, and use Canon's clean INFO screen. The viewfinder and HDMI unplugged give the image back at once.
+
+Display: info, red and colours
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Info on Canon screens
+`````````````````````
+
+Temperature, focal length and battery % on Canon's INFO screens with icons too. Each has its own ON/OFF. Needs Global Draw.
+
+Red display
+```````````
+
+Screen and viewfinder in red, for night and astro: 100 to 12 %. Pictures and movies don't change.
+
+Advanced settings
+`````````````````
+
+**Color scheme** for ML's own graphics; Pure Red is for the night.

@@ -1,0 +1,16 @@
+# Module names in this file will be included in the cam magiclantern.zip
+# file_man: file browser (it can also delete files, on request only)
+# lua: scripting; some calls need property writes, which R6 refuses
+# opengate: whole-sensor 4K (4096x2736); fps24: true 24.00p in 4K UHD
+# alli: Canon's ALL-I in Movie rec. quality, up to 30p
+# crmraw: Canon RAW (.CRM) video with Canon's encoder
+# gyrolog: gyro, accelerometer and zoom next to each clip, for Gyroflow
+# bleusb: Bluetooth stays on with USB connected (phone GPS / remote while tethered)
+file_man
+lua
+opengate
+fps24
+alli
+crmraw
+gyrolog
+bleusb
